@@ -1,0 +1,225 @@
+:root {
+  --teal: #5e8b80;
+  --teal-dark: #3f6a60;
+  --teal-light: #e6efec;
+  --pink: #efd3d1;
+  --cream: #f6efe3;
+  --cream-border: #e3d3b8;
+  --grey: #d9d9d9;
+  --text: #222;
+  --muted: #666;
+  --bg: #fcfcfa;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--bg);
+}
+
+.wrap { max-width: 860px; margin: 0 auto; padding: 0 1.25rem; }
+
+a { color: var(--teal-dark); }
+
+/* Layout with sticky table of contents (wide screens only) */
+/* Small screens: contents as a sticky dropdown bar at the top */
+@media (max-width: 1099px) {
+  .sidetoc {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    margin: 0 -1.25rem;
+    padding: 0 1.25rem;
+    background: var(--bg);
+    border-bottom: 1px solid #e2e2dc;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+  }
+  .sidetoc .sidetoc-title {
+    width: 100%;
+    padding: 0.75rem 0;
+    background: none;
+    border: 0;
+    cursor: pointer;
+    text-align: left;
+    font: inherit;
+    font-size: 0.8rem;
+    color: var(--muted);
+  }
+  .sidetoc .sidetoc-title::after { content: "▾"; float: right; font-size: 1rem; line-height: 1; transition: transform 0.15s; }
+  .sidetoc.open .sidetoc-title::after { transform: rotate(180deg); }
+  .toc-current { text-transform: none; letter-spacing: 0; color: var(--text); font-weight: 600; }
+  .sidetoc > ul { display: none; max-height: 70vh; overflow-y: auto; padding-bottom: 0.75rem; }
+  .sidetoc.open > ul { display: block; }
+  :target { scroll-margin-top: 3.5rem; }
+}
+@media (min-width: 1100px) {
+  /* TOC hugs the left edge; content (and header/footer text) is centred in the remaining space */
+  :root { --toc: 250px; --content: 860px; }
+  .layout { max-width: none; margin: 0; padding: 0; display: grid; grid-template-columns: var(--toc) minmax(0, 1fr); }
+  .layout > main { width: 100%; max-width: var(--content); margin: 0 auto; padding: 0 2rem; }
+  .hero .wrap, footer .wrap {
+    max-width: var(--content);
+    padding: 0 2rem;
+    margin-left: calc(var(--toc) + max(0px, (100% - var(--toc) - var(--content)) / 2));
+  }
+  .sidetoc {
+    display: block;
+    position: sticky;
+    top: 0;
+    align-self: start;
+    max-height: 100vh;
+    overflow-y: auto;
+    padding: 2rem 0.75rem 1rem 1rem;
+    font-size: 0.9rem;
+    line-height: 1.35;
+  }
+  .sidetoc .sidetoc-title { background: none; border: 0; padding: 0; font-family: inherit; pointer-events: none; }
+  .toc-current { display: none; }
+}
+.sidetoc-title { display: block; text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.75rem; font-weight: 600; color: var(--muted); margin: 0 0 0.5rem; }
+.sidetoc ul { list-style: none; margin: 0; padding: 0; }
+.sidetoc ul ul { margin: 0.2rem 0 0.4rem 0.6rem; padding-left: 0.6rem; border-left: 2px solid #e2e2dc; }
+.sidetoc a { display: block; padding: 0.28rem 0.5rem; border-radius: 5px; color: var(--text); text-decoration: none; }
+.sidetoc a span { color: var(--muted); font-size: 0.8em; white-space: nowrap; }
+.sidetoc li.minor a { color: var(--muted); }
+.sidetoc li:not(.extra-item) + li.extra-item { margin-top: 0.35rem; padding-top: 0.35rem; border-top: 1px dashed var(--cream-border); }
+.sidetoc li.extra-item a { font-style: italic; }
+.sidetoc a:hover { background: var(--teal-light); }
+.sidetoc a.active { background: var(--teal); color: #fff; }
+.sidetoc a.active span { color: rgba(255,255,255,0.8); }
+
+/* Header */
+.hero { background: var(--teal); color: #fff; padding: 3rem 0 1.5rem; }
+.hero h1 { font-size: 3.2rem; margin: 0; letter-spacing: -0.02em; }
+.hero .eyebrow { margin: 0; text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.8rem; opacity: 0.85; }
+.hero .lead { font-size: 1.2rem; margin: 0.5rem 0 0.5rem; }
+
+/* Sections */
+section { padding: 2rem 0 0.5rem; }
+h2 { font-size: 1.6rem; border-bottom: 2px solid var(--teal); padding-bottom: 0.3rem; }
+.muted { color: var(--muted); font-weight: normal; font-size: 0.92em; }
+
+/* Overview figure */
+.figure { margin: 0; }
+.figure img { width: 100%; height: auto; display: block; border: 1px solid #e2e2dc; border-radius: 6px; background: #fff; }
+.figure figcaption { font-size: 0.88rem; color: var(--muted); margin-top: 0.5rem; }
+.jump { font-size: 0.92rem; line-height: 1.9; }
+
+/* Decisions & guidelines: each decision is a card with a coloured header band */
+.decision, section.extra {
+  background: #fff;
+  border: 1px solid #e2e2dc;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 2rem 0;
+  padding: 0 0 0.6rem;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+.decision > h3, section.extra > h2 {
+  margin: 0 0 0.6rem;
+  padding: 0.7rem 1.25rem 0.75rem;
+  background: var(--pink);
+  font-size: 1.35rem;
+  line-height: 1.25;
+  border: 0;
+}
+.decision > *:not(h3), section.extra > *:not(h2) { margin-left: 1.25rem; margin-right: 1.25rem; }
+.decision > p, section.extra > p { color: #444; }
+
+.num {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: rgba(0,0,0,0.55);
+  margin-bottom: 0.1rem;
+}
+
+/* Decisions without guidelines: compact, grey */
+.decision.minor { box-shadow: none; }
+.decision.minor > h3 { background: var(--grey); font-size: 1.1rem; color: #444; }
+.decision.minor > p { font-size: 0.95rem; }
+
+/* Additional consideration groups: cream, like the figure */
+section.extra { background: #fffdf8; border: 2px dashed var(--cream-border); }
+section.extra > h2 { background: var(--cream); }
+
+/* Guideline: box with a big G-number column on the left */
+.g {
+  position: relative;
+  background: var(--teal-light);
+  border-radius: 8px;
+  padding: 0.7rem 1rem 0.7rem 5rem;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  min-height: 4rem;
+}
+.g h4 { margin: 0.1rem 0 0.35rem; font-size: 1.08rem; color: var(--teal-dark); }
+.g p, .g ul { margin: 0.35rem 0; }
+.gn {
+  position: absolute;
+  left: 0; top: 0; bottom: 0;
+  width: 4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--teal);
+  color: #fff;
+  font-size: 1.15rem;
+  font-weight: 700;
+  border-radius: 8px 0 0 8px;
+}
+
+/* Citations */
+a.ref { color: var(--muted); text-decoration: none; border-bottom: 1px dotted var(--muted); }
+a.ref:hover { color: var(--teal-dark); border-color: var(--teal-dark); }
+.see { font-size: 0.92rem; color: var(--muted) !important; }
+:target { scroll-margin-top: 1rem; }
+.reflist li:target, .cite:target, .res:target { background: #fff6d6; }
+
+/* Resources & cite */
+.resources { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.res { background: #fff; border: 1px solid #e2e2dc; border-top: 4px solid var(--teal); border-radius: 6px; overflow: hidden; display: flex; flex-direction: column; }
+.res img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; display: block; border-bottom: 1px solid #e2e2dc; }
+.res-body { padding: 0.2rem 1rem 0.8rem; }
+.res h3 { margin: 0.6rem 0 0.3rem; font-size: 1.1rem; }
+.res p { margin: 0.4rem 0; }
+.res .more { font-size: 0.85rem; color: var(--muted); }
+.btn { display: inline-block; background: var(--teal); color: #fff; text-decoration: none; font-weight: 600; font-size: 0.9rem; padding: 0.35rem 0.8rem; border-radius: 5px; }
+.btn:hover { background: var(--teal-dark); }
+.cite { background: #f0f0ec; padding: 0.8rem 1rem; border-radius: 6px; font-size: 0.92rem; overflow-wrap: anywhere; }
+.bibtex { margin: 0 0 1.2rem; font-size: 0.85rem; }
+.bibtex summary {
+  display: inline-block;
+  cursor: pointer;
+  list-style: none;
+  color: var(--teal-dark);
+  font-weight: 600;
+  border: 1px solid var(--teal);
+  border-radius: 5px;
+  padding: 0.15rem 0.6rem;
+  user-select: none;
+}
+.bibtex summary::-webkit-details-marker { display: none; }
+.bibtex summary::before { content: "▸ "; }
+.bibtex[open] summary::before { content: "▾ "; }
+.bibtex summary:hover { background: var(--teal-light); }
+.bibtex[open] { position: relative; }
+.bibtex pre { background: #2b2f2e; color: #e8efec; padding: 0.8rem 1rem; border-radius: 6px; overflow-x: auto; margin: 0.4rem 0 0; font-size: 0.8rem; line-height: 1.45; }
+.bibtex .copy { position: absolute; right: 0.5rem; top: 2rem; background: var(--teal); color: #fff; border: 0; border-radius: 4px; padding: 0.2rem 0.6rem; font: inherit; font-size: 0.78rem; cursor: pointer; }
+.bibtex .copy:hover { background: var(--teal-dark); }
+.bibtex:not([open]) .copy { display: none; }
+.reflist { list-style: none; padding: 0; font-size: 0.88rem; }
+.reflist li { padding-left: 1.5em; text-indent: -1.5em; margin: 0.5rem 0; overflow-wrap: anywhere; border-radius: 4px; }
+
+footer { margin-top: 3rem; padding: 1.5rem 0; background: #f0f0ec; font-size: 0.9rem; color: var(--muted); }
+
+@media (max-width: 640px) {
+  .resources { grid-template-columns: 1fr; }
+  .hero h1 { font-size: 2.4rem; }
+}

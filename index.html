@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HackEDX – Hackathons as EDucational eXperiences</title>
+  <meta name="description" content="HackEDX: a methodological framework with 16 guidelines for organizers and educators to use hackathons as educational experiences.">
+  <link rel="canonical" href="https://hackedx-framework.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://hackedx-framework.github.io/">
+  <meta property="og:title" content="HackEDX – Hackathons as EDucational eXperiences">
+  <meta property="og:description" content="HackEDX: a methodological framework with 16 guidelines for organizers and educators to use hackathons as educational experiences.">
+  <meta property="og:image" content="https://hackedx-framework.github.io/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="HackEDX framework overview: 12 hackathon planning decisions linked to 16 guidelines.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="images/HackEDX-icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">A methodological framework</p>
+    <h1>HackEDX</h1>
+    <p class="lead">16 guidelines for using <strong>Hack</strong>athons as <strong>ED</strong>ucational e<strong>X</strong>periences.</p>
+  </div>
+</header>
+
+<div class="layout wrap">
+
+<nav class="sidetoc" aria-label="Contents">
+  <button class="sidetoc-title" type="button" aria-expanded="false" aria-controls="toc-list">
+    Contents<span class="toc-current"></span>
+  </button>
+  <ul id="toc-list">
+    <li><a href="#about">About</a></li>
+    <li><a href="#overview">Overview</a></li>
+    <li><a href="#framework">The framework</a>
+      <ul>
+        <li><a href="#d1">1 · Goal <span>G1</span></a></li>
+        <li><a href="#d2">2 · Theme <span>G2–4</span></a></li>
+        <li class="minor"><a href="#d3">3 · Competition</a></li>
+        <li class="minor"><a href="#d4">4 · Stakeholders</a></li>
+        <li class="minor"><a href="#d5">5 · Recruitment</a></li>
+        <li><a href="#d6">6 · Preparation <span>G5–6</span></a></li>
+        <li><a href="#d8">8 · Ideation <span>G7</span></a></li>
+        <li><a href="#d9">9 · Team formation <span>G8–10</span></a></li>
+        <li><a href="#d11">11 · Mentoring <span>G11</span></a></li>
+        <li class="extra-item"><a href="#unexpected">Expecting the unexpected <span>G12–13</span></a></li>
+        <li class="extra-item"><a href="#curriculum">Hackathons in the curriculum <span>G14–16</span></a></li>
+      </ul>
+    </li>
+    <li><a href="#resources">Resources</a></li>
+    <li><a href="#references">References</a></li>
+  </ul>
+</nav>
+
+<main>
+
+  <section id="about">
+    <h2>About</h2>
+    <p>
+      I developed HackEDX as part of my doctoral thesis on learning in hackathons. It is based on
+      four in-person hackathons, run and improved one after the other as part of a Design-Based
+      Research process.
+    </p>
+    <p>
+      HackEDX extends the 12 decisions of the
+      <a href="https://hackathon-planning-kit.org/" target="_blank" rel="noopener">hackathon planning kit</a>
+      (<a class="ref" href="#ref-affia2025">Affia-Jomants et al., 2025</a>) with guidelines for
+      organizers and educators who want to run hackathons with clear learning objectives.
+      Decisions that need no extra consideration for educational hackathons are listed but carry
+      no guideline. The framework focuses on in-person events, but most guidelines can be adapted
+      for virtual or hybrid formats. It is meant as <strong>living documentation</strong>: researchers
+      are welcome to build on, adapt and extend it.
+    </p>
+    <h3 id="cite">How to cite</h3>
+    <p>If you use HackEDX, please cite the thesis:</p>
+    <p class="cite">Schulten, C. M. (2026). <em>Learning in Hackathons: Proposing a methodological
+      framework for the design, implementation and evaluation of interest-driven, community-based
+      events.</em> <a href="https://doi.org/10.17185/duepublico/86365" target="_blank" rel="noopener">https://doi.org/10.17185/duepublico/86365</a></p>
+    <details class="bibtex">
+      <summary>Show BibTeX</summary>
+      <button type="button" class="copy">Copy</button>
+      <pre>@phdthesis{schulten2026learning,
+  author = {Schulten, Cleo M.},
+  title  = {Learning in Hackathons: Proposing a methodological framework for the design, implementation and evaluation of interest-driven, community-based events},
+  school = {University of Duisburg-Essen},
+  year   = {2026},
+  doi    = {10.17185/duepublico/86365}
+}</pre>
+    </details>
+    <p>An initial version of the framework was presented in:</p>
+    <p class="cite" id="ref-schulten2027">Schulten, C., Nolte, A., &amp; Chounta, I.-A. (2027). HackEDX:
+      Towards a Methodological Framework for Hackathons as Educational Experiences.
+      <em>Educational Technology &amp; Society, 30</em>(1), 196–212.
+      <a href="https://doi.org/10.30191/ETS.202701_30(1).RP11" target="_blank" rel="noopener">https://doi.org/10.30191/ETS.202701_30(1).RP11</a></p>
+    <details class="bibtex">
+      <summary>Show BibTeX</summary>
+      <button type="button" class="copy">Copy</button>
+      <pre>@article{schulten2027hackedx,
+  author  = {Schulten, Cleo and Nolte, Alexander and Chounta, Irene-Angelica},
+  title   = {{HackEDX}: Towards a Methodological Framework for Hackathons as Educational Experiences},
+  journal = {Educational Technology \&amp; Society},
+  volume  = {30},
+  number  = {1},
+  pages   = {196--212},
+  year    = {2027},
+  doi     = {10.30191/ETS.202701_30(1).RP11}
+}</pre>
+    </details>
+  </section>
+
+  <section id="overview">
+    <h2>Overview</h2>
+    <figure class="figure">
+      <a href="images/HackEDX.webp" target="_blank" rel="noopener">
+        <img src="images/HackEDX.webp" alt="HackEDX framework: the 12 decisions of the hackathon planning kit on the left, connected to guidelines G1–G11 on the right, plus the groups 'Expecting the unexpected' (G12–G13) and 'Hackathons in the curriculum' (G14–G16).">
+      </a>
+      <figcaption>The HackEDX framework, extending the 12 decisions of the hackathon planning kit
+        (<a class="ref" href="#ref-affia2025">Affia-Jomants et al., 2025</a>; left side based on their
+        work). Click to enlarge.</figcaption>
+    </figure>
+    <p class="jump"><strong>Jump to:</strong>
+      <a href="#d1">Goal</a> · <a href="#d2">Theme</a> · <a href="#d3">Competition</a> ·
+      <a href="#d4">Stakeholders</a> · <a href="#d5">Recruitment</a> · <a href="#d6">Preparation</a> ·
+      <a href="#d8">Ideation</a> · <a href="#d9">Team formation</a> · <a href="#d11">Mentoring</a> ·
+      <a href="#unexpected">Expecting the unexpected</a> · <a href="#curriculum">Curriculum</a>
+    </p>
+  </section>
+
+  <section id="framework">
+    <h2>The framework</h2>
+
+    <article class="decision" id="d1">
+      <h3><span class="num">Decision 1</span> Goal</h3>
+      <p>Aligning participants' learning goals with the organizer's learning objectives is crucial
+        to achieving the intended learning outcomes. Teams may still choose challenges or activities
+        that do not align with their initial learning goals, so additional guidance in the form of
+        scaffolding may be required
+        (<a class="ref" href="#ref-saye2002">Saye &amp; Brush, 2002</a>;
+        <a class="ref" href="#ref-thomas2000">Thomas, 2000</a>).</p>
+      <div class="g" id="g1">
+        <h4><span class="gn">G1</span> Support participants to achieve their personal goals</h4>
+        <p>The learning objectives of the hackathon should be clearly expressed to the participants,
+          as should any challenge-specific sub-objectives. Organizers should encourage teams to align
+          their personal learning goals with these targets.</p>
+      </div>
+    </article>
+
+    <article class="decision" id="d2">
+      <h3><span class="num">Decision 2</span> Theme</h3>
+      <p>The theme can help balance achieving learning goals with keeping a hackathon-like
+        atmosphere through fun or interest-driven elements
+        (<a class="ref" href="#ref-hardin2021">Hardin, 2021</a>;
+        <a class="ref" href="#ref-jones2015">Jones et al., 2015</a>).</p>
+      <div class="g" id="g2">
+        <h4><span class="gn">G2</span> Balance between structure and freedom</h4>
+        <p>Learning needs structure to reach intended objectives; hackathons are characterized by
+          participants' freedom to choose their activities. Educational hackathons need a balance
+          between the two. For example, provide a clear theme and specific challenges that target the
+          learning goals, while letting participants choose which challenges to work on and how to
+          approach them.</p>
+      </div>
+      <p>An attractive theme can also draw in participants who are not primarily motivated by learning.</p>
+      <div class="g" id="g3">
+        <h4><span class="gn">G3</span> Tailor the hackathon to accommodate diverse motivations</h4>
+        <p>Participants can learn regardless of their primary motivation, and intrinsic motivation
+          beyond learning may support sustained engagement
+          (<a class="ref" href="#ref-deci2012">Deci &amp; Ryan, 2012</a>). Organizers should
+          (1) embrace <strong>fun</strong> as an essential factor of both learning
+          (<a class="ref" href="#ref-hootstein1994">Hootstein, 1994</a>;
+          <a class="ref" href="#ref-rusk2016">Rusk, 2016</a>;
+          <a class="ref" href="#ref-sentance2017">Sentance et al., 2017</a>) and hackathons, keeping
+          the “hackathon spirit”, and (2) avoid <strong>gate-keeping</strong>: accept participants
+          regardless of motivation, as far as sign-up numbers allow.</p>
+      </div>
+      <p>As part of the theme, organizers can set specific challenges, with difficulties that match
+        the expected audience's knowledge and experience.</p>
+      <div class="g" id="g4">
+        <h4><span class="gn">G4</span> Variety of difficulty levels</h4>
+        <p>Challenges should cover a range of difficulty levels, so participants can choose a challenge
+          that fits their prior knowledge.</p>
+      </div>
+      <p class="see">Example: <a href="#res-arcade">Arcade Machine</a>, a set of challenges at different difficulty levels.</p>
+    </article>
+
+    <article class="decision minor" id="d3">
+      <h3><span class="num">Decision 3</span> Competition / cooperation</h3>
+      <p>Hackathons can be stressful, which can lead participants to stick with familiar tools rather
+        than try new things (<a class="ref" href="#ref-gama2018">Gama, Gonçalves, &amp; Alessio, 2018</a>).
+        Competition is significantly related to test anxiety
+        (<a class="ref" href="#ref-hoferichter2017">Hoferichter &amp; Raufelder, 2017</a>), and
+        unexpectedly “losing” or being ranked can harm self-worth, made worse by the rarity of
+        rewards for “winners” (<a class="ref" href="#ref-wang2003">Wang &amp; Yang, 2003</a>).
+        On the other hand, competition can increase motivation and engagement
+        (<a class="ref" href="#ref-murayama2021">Murayama et al., 2021</a>). Adding competition to a
+        learning-focused hackathon should be considered and planned carefully.</p>
+    </article>
+
+    <article class="decision minor" id="d4">
+      <h3><span class="num">Decision 4</span> Stakeholder involvement</h3>
+      <p>Besides providing challenges, mentoring, or judging, stakeholders can bring educational or
+        pedagogical expertise to support the hackathon's learning objectives.</p>
+    </article>
+
+    <article class="decision minor" id="d5">
+      <h3><span class="num">Decision 5</span> Participant recruitment</h3>
+      <p>Voluntary educational hackathons recruit like any other hackathon. When the hackathon is a
+        mandatory part of the curriculum, recruitment is not needed; motivating students becomes
+        the focus instead (see <a href="#g3">G3</a>).</p>
+    </article>
+
+    <article class="decision" id="d6">
+      <h3><span class="num">Decision 6</span> Specialized preparation</h3>
+      <p>On-site tutorials alone were not enough to cover setup and the problems that come with it,
+        especially in a short event. Some preparation should move to before the hackathon.</p>
+      <div class="g" id="g5">
+        <h4><span class="gn">G5</span> Support for tool setup</h4>
+        <p>Before the hackathon, tell participants about the technical requirements and what to
+          install. Ideally, provide setup instructions or tutorials, and possibly online Q&amp;A
+          sessions.</p>
+      </div>
+      <p>Supporting participants before the event is strongly recommended, but it does not ensure
+        they arrive well-prepared: few participants used the toolbox, either because it did not seem
+        relevant to them or because they lacked time before the event.</p>
+      <div class="g" id="g6">
+        <h4><span class="gn">G6</span> Realistic expectations of participant preparation</h4>
+        <p>Expect realistic effort from participants in preparing. Information before the hackathon is
+          advisable, but it does not remove the need for on-site support with setup or technical
+          difficulties.</p>
+      </div>
+      <p class="see">Example: <a href="#res-toolbox">Participant Toolbox</a>.</p>
+    </article>
+
+    <article class="decision" id="d8">
+      <h3><span class="num">Decision 8</span> Ideation</h3>
+      <p>Ideation can be used to align participants' activities and learning goals with the
+        hackathon's learning objectives. With given challenges, ideation reduces to choosing a
+        challenge; with free topics, teams need guidance.</p>
+      <div class="g" id="g7">
+        <h4><span class="gn">G7</span> Guidance in ideation</h4>
+        <p>Help participants or teams find appropriate and manageable topics that align with the
+          hackathon's learning objectives and their personal learning goals, for example by providing
+          examples, guiding a brainstorming session, or filtering participant-suggested topics before
+          team formation.</p>
+      </div>
+    </article>
+
+    <article class="decision" id="d9">
+      <h3><span class="num">Decision 9</span> Team formation</h3>
+      <p>Given the various motivations, goals, and objectives, organizers should guide team
+        formation, by assigning teams or guiding the process, to build a solid foundation for
+        collaborative learning (<a class="ref" href="#ref-dillenbourg1999">Dillenbourg, 1999</a>).</p>
+      <div class="g" id="g8">
+        <h4><span class="gn">G8</span> Support of team formation</h4>
+        <p>Help participants form teams that can achieve the hackathon's learning objectives. Consider:</p>
+        <ul>
+          <li>whether teams benefit from <strong>homogeneous</strong> groups, e.g. in motivation, learning goals, and prior knowledge;</li>
+          <li>whether teams benefit from <strong>heterogeneous</strong> backgrounds and prior knowledge for ideation and covering different expertise;</li>
+          <li>whether to prioritize keeping participants together who joined together (if they wish to).</li>
+        </ul>
+      </div>
+      <div class="g" id="g9">
+        <h4><span class="gn">G9</span> Guidance on roles within the teams</h4>
+        <p>Teams that are heterogeneous in relevant skills may need help finding roles or tasks for
+          all members, for example through example roles or by suggesting roles during team formation
+          as a form of scaffolding (<a class="ref" href="#ref-dillenbourg1999">Dillenbourg, 1999</a>).</p>
+      </div>
+      <div class="g" id="g10">
+        <h4><span class="gn">G10</span> Prioritization of team formation criteria</h4>
+        <p>Decide which criteria are crucial to your objectives and which are optional. With few
+          participants, applying all criteria dilutes the ideal team composition, so you can fall
+          back on the priorities.</p>
+      </div>
+      <p class="see">Example: <a href="#res-groupformer">Group Former</a>.</p>
+    </article>
+
+    <article class="decision" id="d11">
+      <h3><span class="num">Decision 11</span> Mentoring</h3>
+      <p>More knowledgeable peers as mentors can offer a safe, comfortable environment to ask for
+        help, which is crucial in the learning process
+        (<a class="ref" href="#ref-miles2022">Miles &amp; Vela, 2022</a>;
+        <a class="ref" href="#ref-smalley2020">Smalley &amp; Hopkins, 2020</a>). Instructors or
+        experts as mentors can bring needed expertise for the learning objectives.</p>
+      <div class="g" id="g11">
+        <h4><span class="gn">G11</span> Mentoring should help participants to help themselves</h4>
+        <p>Mentors should give directions and hints instead of solving problems for participants. That
+          way, problems become learning opportunities. Make sure mentors follow this approach and that
+          participants know mentors are available to help.</p>
+      </div>
+    </article>
+  </section>
+
+  <section id="unexpected" class="extra">
+    <h2>Expecting the unexpected</h2>
+    <p>Some problems are intended to contribute to learning; others get in the way of progress.
+      Organizers should be ready for both.</p>
+    <div class="g" id="g12">
+      <h4><span class="gn">G12</span> Preparing for expected issues in the hackathon</h4>
+      <p>Prepare hints, instructions, or tutorials for expected issues, available to participants or
+        only to mentors as a reference. This can be combined with scaffolding (see <a href="#g1">G1</a>).</p>
+    </div>
+    <div class="g" id="g13">
+      <h4><span class="gn">G13</span> Adapting to unexpected issues in and after the hackathon</h4>
+      <p><strong>G13a – During the event:</strong> be flexible. Time buffers in the schedule leave room
+        to develop solutions; brainstorm with organizers, mentors, and participants.</p>
+      <p><strong>G13b – After the event:</strong> reflect on the issues you encountered and adapt
+        future events. This framework is itself living documentation to be improved over time.</p>
+    </div>
+  </section>
+
+  <section id="curriculum" class="extra">
+    <h2>Hackathons in the curriculum</h2>
+    <p>Considerations for integrating hackathons into formal education.</p>
+    <div class="g" id="g14">
+      <h4><span class="gn">G14</span> Clear connection to the curriculum</h4>
+      <p>Make the connection explicit: Who organizes the event? What will participants learn or
+        practice? How does it tie into the curriculum? Missing connections can lower motivation and
+        satisfaction.</p>
+    </div>
+    <p>Hackathons are conventionally voluntary events that participants join in their free time
+      (<a class="ref" href="#ref-hardin2021">Hardin, 2021</a>;
+      <a class="ref" href="#ref-jones2015">Jones et al., 2015</a>;
+      <a class="ref" href="#ref-turner2021">A. J. Turner et al., 2021</a>). In formal education,
+      this needs balancing.</p>
+    <div class="g" id="g15">
+      <h4><span class="gn">G15</span> Voluntary participation in the curriculum</h4>
+      <p>Voluntary participation can be kept, for example by setting the hackathon up as:</p>
+      <ul>
+        <li>an optional part of a course for bonus points,</li>
+        <li>a mandatory component of a course that is itself optional, or</li>
+        <li>an optional component of the curriculum (e.g. a practical project).</li>
+      </ul>
+    </div>
+    <p>A critical aspect of hackathons that contrasts with formal education is allowing for failure
+      (<a class="ref" href="#ref-hardin2021">Hardin, 2021</a>), which clashes with using the
+      hackathon for assessment.</p>
+    <div class="g" id="g16">
+      <h4><span class="gn">G16</span> Balance learning through failure with assessment</h4>
+      <p>Assess the process, not just the final product: What issues did students face? How did they
+        adapt? What did they learn from their struggles? Support self-reflection on what they learned,
+        whether they are satisfied, what did not go as planned, and what they would do differently
+        (<a class="ref" href="#ref-barroso2012">Barroso &amp; Morgan, 2012</a>).</p>
+    </div>
+  </section>
+
+  <section id="resources">
+    <h2>Resources</h2>
+    <p>Materials created while developing the framework.</p>
+    <div class="resources">
+      <div class="res" id="res-toolbox">
+        <img src="images/Toolbox.webp" alt="Screenshot of the Participant Toolbox: a documentation site with tutorials such as Introduction to Git and Introduction to Pygame." loading="lazy">
+        <div class="res-body">
+          <h3>Participant Toolbox</h3>
+          <p>After the first hackathon, we designed a toolbox for participants to prepare for the
+            hackathon. Relates to <a href="#g5">G5</a> and <a href="#g6">G6</a>.</p>
+          <p><a class="btn" href="https://github.com/HackEDX-Framework/Hackathon_toolbox" target="_blank" rel="noopener">View on GitHub →</a></p>
+          <p class="more">More in: Schulten, C., Moharam, O., &amp; Chounta, I.-A. (2025). What Do We Need
+            for This? Organized Participant Preparation Before a Hackathon. <em>Mensch und Computer
+            2025 – Workshopband</em>.
+            <a href="https://dl.gi.de/items/65ef3d62-be6b-4e7a-8429-4d97f01ba6c5" target="_blank" rel="noopener">dl.gi.de</a></p>
+        </div>
+      </div>
+      <div class="res" id="res-arcade">
+        <img src="images/Arcade_Machine.webp" alt="Screenshot of the Code Arcade menu with five games: Toytown Traffic, Snake, Space Shooter, Pong and Mumble Pinball." loading="lazy">
+        <div class="res-body">
+          <h3>Arcade Machine</h3>
+          <p>An unfinished virtual arcade machine with 5 games that are missing functionality.
+            Participants complete the games by working on challenges. Used in the first and fourth
+            hackathon and improved in between. Relates to <a href="#g2">G2</a> and <a href="#g4">G4</a>.</p>
+          <p><a class="btn" href="https://github.com/HackEDX-Framework/ArcadeMachine" target="_blank" rel="noopener">View on GitHub →</a></p>
+          <p class="more">More in: <a href="#ref-schulten2027">Schulten, Nolte, &amp; Chounta (2027)</a>.</p>
+        </div>
+      </div>
+      <div class="res" id="res-groupformer">
+        <img src="images/Group_Former.webp" alt="Screenshot of the Group Former tool: weighted participant attributes and team size settings." loading="lazy">
+        <div class="res-body">
+          <h3>Group Former</h3>
+          <p>An automated group formation tool used in the fourth hackathon. It uses participants'
+            pre-questionnaire responses to create and propose teams. Relates to
+            <a href="#g8">G8</a>–<a href="#g10">G10</a>.</p>
+          <p><a class="btn" href="https://github.com/HackEDX-Framework/group_former" target="_blank" rel="noopener">View on GitHub →</a></p>
+          <p class="more">More in: <a href="#ref-schulten2027">Schulten, Nolte, &amp; Chounta (2027)</a>.</p>
+        </div>
+      </div>
+      <div class="res" id="res-methods">
+        <img src="images/methods.webp" alt="Sample data collection materials: questionnaire, group observation sheet, challenge sheet and interview protocol." loading="lazy">
+        <div class="res-body">
+          <h3>Methods</h3>
+          <p>The methods used to collect data in each of the four hackathons, collected in an online
+            repository.</p>
+          <p><a class="btn" href="https://osf.io/qdavm/overview" target="_blank" rel="noopener">View on OSF →</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="references">
+    <h2>References</h2>
+    <ul class="reflist">
+      <li id="ref-affia2025">Affia-Jomants, A.-A. O., Gama, K., Herbsleb, J. D., &amp; Nolte, A. (2025). How to organize an in-person, online or hybrid hackathon – A revised planning kit. <a href="https://doi.org/10.48550/arXiv.2008.08025" target="_blank" rel="noopener">https://doi.org/10.48550/arXiv.2008.08025</a></li>
+      <li id="ref-barroso2012">Barroso, L. R., &amp; Morgan, J. (2012). Utilizing reflection in projects for increased metacognition and enhanced learning. <em>2012 IEEE Frontiers in Education Conference (FIE)</em>, 1–5. <a href="https://doi.org/10.1109/FIE.2012.6462335" target="_blank" rel="noopener">https://doi.org/10.1109/FIE.2012.6462335</a></li>
+      <li id="ref-deci2012">Deci, E. L., &amp; Ryan, R. M. (2012). Self-determination theory. <em>Handbook of theories of social psychology, 1</em>(20), 416–436.</li>
+      <li id="ref-dillenbourg1999">Dillenbourg, P. (1999). What do you mean by collaborative learning? <em>Collaborative-learning: Cognitive and computational approaches</em>, 1–19.</li>
+      <li id="ref-gama2018">Gama, K., Gonçalves, B. A., &amp; Alessio, P. (2018). Hackathons in the formal learning process. <em>Proceedings of the 23rd Annual ACM Conference on Innovation and Technology in Computer Science Education</em>, 248–253. <a href="https://doi.org/10.1145/3197091.3197138" target="_blank" rel="noopener">https://doi.org/10.1145/3197091.3197138</a></li>
+      <li id="ref-hardin2021">Hardin, C. D. (2021). “Learning from Mistakes is the Best Thing”: Risk and Persistence at Hackathons. <em>21st Koli Calling International Conference on Computing Education Research</em>, 1–10. <a href="https://doi.org/10.1145/3488042.3490175" target="_blank" rel="noopener">https://doi.org/10.1145/3488042.3490175</a></li>
+      <li id="ref-hoferichter2017">Hoferichter, F., &amp; Raufelder, D. (2017). Competition in class hinders scholastic well-being effects on test anxiety in secondary school students (K. A. Moore, P. Buchwald, &amp; S. Howard, Eds.), 105–114.</li>
+      <li id="ref-hootstein1994">Hootstein, E. W. (1994). Enhancing student motivation: Make learning interesting and relevant. <em>Education, 114</em>(3), 475–479. <a href="https://api.semanticscholar.org/CorpusID:145245372" target="_blank" rel="noopener">https://api.semanticscholar.org/CorpusID:145245372</a></li>
+      <li id="ref-jones2015">Jones, G. M., Semel, B., &amp; Le, A. (2015). “There's no rules. It's hackathon.”: Negotiating Commitment in a Context of Volatile Sociality. <em>Journal of Linguistic Anthropology, 25</em>(3), 322–345.</li>
+      <li id="ref-miles2022">Miles, S. J., &amp; Vela, K. N. (2022). Asking for help as a key to success: The relationship between student help-seeking skills and mathematics self-efficacy. <em>School Science and Mathematics, 122</em>(7), 371–380. <a href="https://doi.org/10.1111/ssm.12553" target="_blank" rel="noopener">https://doi.org/10.1111/ssm.12553</a></li>
+      <li id="ref-murayama2021">Murayama, K., Elliot, A. J., &amp; Jury, M. (2021). Motivational Dynamics Underlying Competition: The Opposing Processes Model of Competition and Performance. In S. M. Garcia, A. Tor, &amp; A. J. Elliot (Eds.), <em>The Oxford Handbook of the Psychology of Competition</em> (1st ed., pp. 189–209). Oxford University Press. <a href="https://doi.org/10.1093/oxfordhb/9780190060800.013.8" target="_blank" rel="noopener">https://doi.org/10.1093/oxfordhb/9780190060800.013.8</a></li>
+      <li id="ref-rusk2016">Rusk, N. (2016). Motivation for making. In K. Peppler, E. R. Halverson, &amp; Y. B. Kafai (Eds.), <em>Makeology</em> (pp. 85–108). Routledge. <a href="https://doi.org/10.4324/9781315726496" target="_blank" rel="noopener">https://doi.org/10.4324/9781315726496</a></li>
+      <li id="ref-saye2002">Saye, J. W., &amp; Brush, T. (2002). Scaffolding critical reasoning about history and social issues in multimedia-supported learning environments. <em>Educational Technology Research and Development, 50</em>(3), 77–96. <a href="https://doi.org/10.1007/BF02505026" target="_blank" rel="noopener">https://doi.org/10.1007/BF02505026</a></li>
+      <li id="ref-sentance2017">Sentance, S., Waite, J., Hodges, S., MacLeod, E., &amp; Yeomans, L. (2017). “Creating cool stuff”: Pupils' experience of the BBC micro:bit. <em>Proceedings of the 2017 ACM SIGCSE Technical Symposium on Computer Science Education</em>, 531–536. <a href="https://doi.org/10.1145/3017680.3017749" target="_blank" rel="noopener">https://doi.org/10.1145/3017680.3017749</a></li>
+      <li id="ref-smalley2020">Smalley, R., &amp; Hopkins, S. (2020). Social climate and help-seeking avoidance in secondary mathematics classes. <em>The Australian Educational Researcher, 47</em>. <a href="https://doi.org/10.1007/s13384-020-00383-y" target="_blank" rel="noopener">https://doi.org/10.1007/s13384-020-00383-y</a></li>
+      <li id="ref-thomas2000">Thomas, J. W. (2000). <em>A Review of Research on Project-Based Learning</em> [Doctoral dissertation, The Autodesk Foundation].</li>
+      <li id="ref-turner2021">Turner, A. J., Hardin, C. D., &amp; Berland, M. (2021). Hackathons and 'i'dentities: Museum Visitor Identities in Other Informal Learning Environments. <em>Visitor Studies, 24</em>(2), 184–202. <a href="https://doi.org/10.1080/10645578.2021.1925505" target="_blank" rel="noopener">https://doi.org/10.1080/10645578.2021.1925505</a></li>
+      <li id="ref-wang2003">Wang, X. H., &amp; Yang, B. (2003). Why Competition may Discourage Students from Learning? A Behavioral Economic Analysis. <em>Education Economics, 11</em>(2), 117–128. <a href="https://doi.org/10.1080/09645290210131656" target="_blank" rel="noopener">https://doi.org/10.1080/09645290210131656</a></li>
+    </ul>
+  </section>
+
+</main>
+
+</div>
+
+<footer>
+  <div class="wrap">
+    <p>HackEDX · <a href="https://github.com/HackEDX-Framework" target="_blank" rel="noopener">HackEDX-Framework on GitHub</a></p>
+  </div>
+</footer>
+
+<script>
+  // Highlight the table-of-contents entry for the section currently in view.
+  (function () {
+    var links = Array.prototype.slice.call(document.querySelectorAll('.sidetoc a'));
+    var targets = links.map(function (a) { return document.querySelector(a.getAttribute('href')); });
+    function update() {
+      var line = window.innerHeight * 0.3, current = -1;
+      targets.forEach(function (t, i) { if (t && t.getBoundingClientRect().top <= line) current = i; });
+      links.forEach(function (a, i) { a.classList.toggle('active', i === current); });
+      // On small screens, show the current section next to "Contents"
+      label.textContent = current >= 0 ? ' · ' + links[current].firstChild.textContent.replace(/^\d+ · /, '').trim() : '';
+    }
+
+    // Small screens: the contents bar opens and closes as a dropdown
+    var nav = document.querySelector('.sidetoc');
+    var btn = nav.querySelector('.sidetoc-title');
+    var label = nav.querySelector('.toc-current');
+    function setOpen(open) { nav.classList.toggle('open', open); btn.setAttribute('aria-expanded', open); }
+    btn.addEventListener('click', function () { setOpen(!nav.classList.contains('open')); });
+    links.forEach(function (a) { a.addEventListener('click', function () { setOpen(false); }); });
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+  })();
+
+  // "Copy" buttons for the BibTeX entries
+  document.querySelectorAll('.bibtex .copy').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var text = btn.parentNode.querySelector('pre').textContent;
+      navigator.clipboard.writeText(text).then(function () {
+        btn.textContent = 'Copied ✓';
+        setTimeout(function () { btn.textContent = 'Copy'; }, 2000);
+      });
+    });
+  });
+</script>
+
+</body>
+</html>
